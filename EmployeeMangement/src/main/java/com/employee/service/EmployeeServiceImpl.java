@@ -42,7 +42,7 @@ public class EmployeeServiceImpl implements EmployeeService
 		{
 		
 			existing.setEmpName(employee.getEmpName());
-			existing.setEmpDepartment(employee.getEmpDepartment());
+			
 			existing.setEmpEmail(employee.getEmpEmail());
 			existing.setEmpSalary(employee.getEmpSalary());
 			
